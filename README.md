@@ -65,6 +65,9 @@ wsa://com.apple.android.music
 
 ## Support tables
 
+* [Apps](#apps)
+* [Games](#games)
+
 ### Apps
 
 * [iOS](#ios)
